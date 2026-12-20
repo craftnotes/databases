@@ -100,6 +100,7 @@ Recommended starting exercises:
 Good foundational resources:
 
 - [SQLBolt](https://sqlbolt.com/) - Interactive lessons for learning SQL basics through hands-on examples.
+- [SQL.sb](https://sql.sb/en/sql/) - Practical SQL guides with interactive examples.
 - [PostgreSQL Tutorial](https://www.postgresqltutorial.com/) - Practical tutorials covering PostgreSQL, SQL, tables, joins, indexes, and functions.
 - [Use The Index, Luke](https://use-the-index-luke.com/) - A clear guide to SQL indexing and query performance.
 
